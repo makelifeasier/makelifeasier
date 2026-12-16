@@ -7,6 +7,7 @@
 | 项目 | 可以用它做什么 |
 | --- | --- |
 | [学习通课件批量下载](https://github.com/makelifeasier/chaoxing-pdfdownloader-courseware) | 跨章节预览 PDF 和 PPT，按原名或章节名打包。 [打开 ↗](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/) |
+| [Claude Desktop Protection](https://github.com/makelifeasier/claude-desktop-protection) | 为 Windows 11 上的 Claude 桌面版和辅助进程限制网络访问路径，可选配专用 Firefox。 [下载与配置 ↗](https://makelifeasier.github.io/claude-desktop-protection/) |
 | [Mihomo Kill Switch](https://github.com/makelifeasier/mihomo-kill-switch-windows) | 为使用 TUN 的 Clash Verge Rev 提供断流保护。 [打开 ↗](https://makelifeasier.github.io/mihomo-kill-switch-windows/) |
 | [Obsidian 三端同步](https://github.com/makelifeasier/obsidian-sync-deploy) | 在 Windows、Android 和 iOS 之间同步笔记。 [打开 ↗](https://makelifeasier.github.io/obsidian-sync-deploy/) |
 | [兰大课表](https://github.com/makelifeasier/LZU-timetable-manager) | 导入兰州大学课表，在桌面查看时间和教室。 [打开 ↗](https://makelifeasier.github.io/LZU-timetable-manager/) |
