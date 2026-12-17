@@ -4,6 +4,8 @@
 
 [工具与使用指南](https://makelifeasier.github.io/) · [Projects and downloads](https://makelifeasier.github.io/)
 
+**联系我 / Contact**　[mklfesr@outlook.com](mailto:mklfesr@outlook.com)
+
 | 项目 | 可以用它做什么 |
 | --- | --- |
 | [学习通课件批量下载](https://github.com/makelifeasier/chaoxing-pdfdownloader-courseware) | 跨章节预览 PDF 和 PPT，按原名或章节名打包。 [打开 ↗](https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/) · [留言 / Feedback](https://github.com/makelifeasier/chaoxing-pdfdownloader-courseware/discussions/1) |
